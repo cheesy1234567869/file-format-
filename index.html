@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arctic Monkeys | Fan Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>ARCTIC MONKEYS</h1>
+        <p>One band. A thousand memories.</p>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#videos">Videos</a>
+            <a href="#music">Music</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#concert">Concert</a>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>About the Band</h2>
+        <p>
+            Arctic Monkeys are an English rock band formed in
+            Sheffield in 2002. Known for their unique sound,
+            meaningful lyrics and unforgettable performances,
+            they have become one of the most popular British
+            rock bands.
+        </p>
+    </section>
+
+    <section id="videos">
+        <h2>Live Concert Videos</h2>
+
+        <div class="media">
+            <video controls>
+                <source src="videos/concert1.mp4" type="video/mp4">
+            </video>
+
+            <video controls>
+                <source src="videos/concert2.mp4" type="video/mp4">
+            </video>
+
+            <video controls>
+                <source src="videos/concert3.mp4" type="video/mp4">
+            </video>
+        </div>
+    </section>
+
+    
+<section id="music">
+    <h2>Listen to Music</h2>
+
+    <div class="music-player">
+
+        <p>Song 1</p>
+        <audio controls preload="metadata">
+            <source src="./music/song1.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+
+        <p>Song 2</p>
+        <audio controls preload="metadata">
+            <source src="./music/song2.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+
+        <p>Song 3</p>
+        <audio controls preload="metadata">
+            <source src="./music/song3.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+
+    </div>
+</section>
+
+    <section id="gallery">
+        <h2>Photo Gallery</h2>
+
+        <div class="gallery">
+            <img src="images/band.jpg" alt="Band photo">
+            <img src="images/concert.jpg" alt="Rock concert">
+            <img src="images/guitar.jpg" alt="Electric guitar">
+        </div>
+    </section>
+
+    <section id="youtube">
+        <h2>My Favourite Arctic Monkeys Music Video</h2>
+
+        <iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed/bpOSxM0rNPM"
+    title="Arctic Monkeys - Do I Wanna Know?"
+    allowfullscreen>
+</iframe>
+    </section>
+
+    <section id="concert">
+        <h2>Concert Venue</h2>
+        <p>Utilita Arena Sheffield, Sheffield, England</p>
+
+        <iframe
+            src="https://www.google.com/maps?q=Utilita+Arena+Sheffield&output=embed"
+            loading="lazy">
+        </iframe>
+    </section>
+
+    <footer>
+        <p>Arctic Monkeys Fan Website | 2026</p>
+    </footer>
+
+</body>
+</html>
